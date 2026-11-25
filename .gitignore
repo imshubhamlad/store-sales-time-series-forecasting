@@ -29,3 +29,5 @@ models/
 # OS files
 .DS_Store
 Thumbs.db
+# SQLite database copy of the datasets
+*.db
