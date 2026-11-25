@@ -36,6 +36,7 @@ The selected model is **15.4% better** than the best baseline and wins on every 
 ├── data/        # Kaggle CSVs (not tracked)
 ├── models/      # trained LightGBM models (generated, not tracked)
 ├── outputs/     # submission.csv and other outputs (generated, not tracked)
+├── LICENSE
 ├── requirements.txt
 └── README.md
 ```
@@ -72,3 +73,7 @@ The test set has no sales values, so the score on it is only available by submit
 - Blending with a direct (non-recursive) multi-horizon model.
 - A school-season feature for SCHOOL AND OFFICE SUPPLIES, the hardest family.
 - Tuning the zero-rule window and the training start date.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
