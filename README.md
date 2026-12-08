@@ -16,6 +16,10 @@ Forecasting 16 days of daily sales for 1,782 series (54 Favorita stores × 33 pr
 
 The selected model is **15.4% better** than the best baseline and wins on every fold.
 
+![Validation fold 0: error by horizon and actual vs forecast total sales](images/validation_forecast_fold0.png)
+
+*Most recent validation window (2017-07-31 to 2017-08-15). Left: the model's error stays well below the weekday baseline on every day of the 16-day horizon. Right: forecast vs actual total daily sales across all stores.*
+
 ## Approach
 
 1. **Data preparation:** quality checks, then merges of store attributes, oil prices (forward/back-filled over weekends and holidays), transactions and holiday flags. Holidays are collapsed to one row per date and place, so national, regional (state) and local (city) flags can be merged without duplicating rows.
@@ -33,6 +37,7 @@ The selected model is **15.4% better** than the best baseline and wins on every 
 │   ├── 01_data_preparation.ipynb     # quality checks and merges (train_model / test_model)
 │   ├── 02_eda.ipynb                  # data preparation + exploratory analysis and findings
 │   └── 03_forecasting_lightgbm.ipynb # validation, baselines, features, recursive LightGBM, submission
+├── images/      # charts used in this README
 ├── data/        # Kaggle CSVs (not tracked)
 ├── models/      # trained LightGBM models (generated, not tracked)
 ├── outputs/     # submission.csv and other outputs (generated, not tracked)
